@@ -1,2 +1,2 @@
 # catpad
-Personalized cat macropad
+Personalized cat macropad. macrocat
